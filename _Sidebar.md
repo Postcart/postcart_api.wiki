@@ -22,11 +22,9 @@
 * [Shipping the product](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Paying out a seller](https://github.com/Postcart/postcart_api/wiki/Home)
 
-**Insights for sellers**
-* [Getting analytics](https://github.com/Postcart/postcart_api/wiki/Home)
-
 **Additional powerful features**
-* [Validting addresses](https://github.com/Postcart/postcart_api/wiki/Home)
+* [Getting sales analytics](https://github.com/Postcart/postcart_api/wiki/Home)
+* [Validating addresses](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Get shipping quotes](https://github.com/Postcart/postcart_api/wiki/Home)
 
 
