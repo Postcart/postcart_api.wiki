@@ -16,7 +16,11 @@
 * [Buying from a post](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Buying from multiple posts](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Checking out and payments](https://github.com/Postcart/postcart_api/wiki/Home)
-* [Manage orders](https://github.com/Postcart/postcart_api/wiki/Home)
+
+**Managing Orders**
+* [Receiving your first order](https://github.com/Postcart/postcart_api/wiki/Home)
+* [Shipping the product](https://github.com/Postcart/postcart_api/wiki/Home)
+* [Paying out a seller](https://github.com/Postcart/postcart_api/wiki/Home)
 
 **Insights for sellers**
 * [Getting analytics](https://github.com/Postcart/postcart_api/wiki/Home)
