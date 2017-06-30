@@ -1,1 +1,1 @@
-© 2017 Postcart LLC
+© 2017 Postcart LLC - Postcart is a trademarked brand - This is the official developer documentation for Postcart
