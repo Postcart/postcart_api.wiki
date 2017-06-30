@@ -1,1 +1,1 @@
-[Getting Started](https://github.com/Postcart/postcart_api/wiki/Getting-Started)
+[Getting Started](https://github.com/Postcart/postcart_api/wiki/Home)
