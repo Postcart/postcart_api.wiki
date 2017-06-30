@@ -1,3 +1,4 @@
+*Menu
 * [Getting Started](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Features](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Installation](https://github.com/Postcart/postcart_api/wiki/Home)
@@ -7,7 +8,7 @@
 * [Posting on instagram](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Posting on G+, LinkedIn, Pinterest, Twitter](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Creating a QR code for your Postcart](https://github.com/Postcart/postcart_api/wiki/Home)
-* [Creating an Embed code for your Postcart](https://github.com/Postcart/postcart_api/wiki/Home)
+* [Embedding Postcart in other sites](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Creating your first buyer](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Buying from a post](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Buying from multiple posts](https://github.com/Postcart/postcart_api/wiki/Home)
