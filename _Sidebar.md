@@ -1,14 +1,14 @@
 [Getting Started](https://github.com/Postcart/postcart_api/wiki/Home)
-[Features]
-[Installation]
-[Creating your first seller]
-[Creating your first Postcart]
-[Posting on facebook]
-[Posting on instagram]
-[Posting on G+, LinkedIn, Pinterest, Twitter]
-[Creating a QR code for your Postcart]
-[Creating an Embed code for your Postcart]
-[Creating your first buyer]
-[Buying from a post]
-[Buying from multiple posts]
-[Receiving your first order]
+[Features](https://github.com/Postcart/postcart_api/wiki/Home)
+[Installation](https://github.com/Postcart/postcart_api/wiki/Home)
+[Creating your first seller](https://github.com/Postcart/postcart_api/wiki/Home)
+[Creating your first Postcart](https://github.com/Postcart/postcart_api/wiki/Home)
+[Posting on facebook](https://github.com/Postcart/postcart_api/wiki/Home)
+[Posting on instagram](https://github.com/Postcart/postcart_api/wiki/Home)
+[Posting on G+, LinkedIn, Pinterest, Twitter](https://github.com/Postcart/postcart_api/wiki/Home)
+[Creating a QR code for your Postcart](https://github.com/Postcart/postcart_api/wiki/Home)
+[Creating an Embed code for your Postcart](https://github.com/Postcart/postcart_api/wiki/Home)
+[Creating your first buyer](https://github.com/Postcart/postcart_api/wiki/Home)
+[Buying from a post](https://github.com/Postcart/postcart_api/wiki/Home)
+[Buying from multiple posts](https://github.com/Postcart/postcart_api/wiki/Home)
+[Receiving your first order](https://github.com/Postcart/postcart_api/wiki/Home)
