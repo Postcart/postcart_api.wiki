@@ -20,3 +20,8 @@
 
 **Insights for sellers**
 * [Getting analytics](https://github.com/Postcart/postcart_api/wiki/Home)
+
+**Additional powerful features**
+* [Validting addresses](https://github.com/Postcart/postcart_api/wiki/Home)
+* [Get shipping quotes](https://github.com/Postcart/postcart_api/wiki/Home)
+
