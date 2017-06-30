@@ -17,3 +17,6 @@
 * [Buying from multiple posts](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Checking out and payments](https://github.com/Postcart/postcart_api/wiki/Home)
 * [Receiving your first order](https://github.com/Postcart/postcart_api/wiki/Home)
+
+**Insights for sellers**
+* [Getting analytics](https://github.com/Postcart/postcart_api/wiki/Home)
