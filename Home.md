@@ -13,13 +13,19 @@ The Postcart API is written in PHP. Through the Postcart API, you will be able t
 Postcart believes in creativity and empowers developers by providing an API that could help them make e-commerce, payment transactions and order management hassle-free. 
 
 In order to have access to our API, shoot us a quick email on admin@postcart.us
-We will provide you with an APP name and APP key. 
+We will provide you with an APP name and APP key pair for a Test Mode and another pair for the Production Mode.
 Those will be needed to access the API.
+
 
 **Installation**
 
 First and foremost, you will need to download some files that will help you connect to the API.
-You can download it [here](https://post-cart.com/Postcart/public_api/postcart_api_v1.zip)
-The compressed folder contains the main file called "apicaller.php". This file handles all PHP communications and requests with the Postcart API.
+You can download the Demo Mode API [here](https://demo.postcart.us/Postcart/public_api/postcart_api_v1_demo.zip)
+You can download the Production Mode API [here](https://post-cart.com/Postcart/public_api/postcart_api_v1.zip)
 
-Your project should require "apicaller.php".
+The compressed files contain the the demo file called "apicaller_demo.php" and the production file called "apicaller.php". Those files handle all PHP communications with either the Demo or the Production server.
+
+Your project should require either  "apicaller_demo.php" for the Demo server OR "apicaller.php" for the Production server. We will refer to that main file as "apicaller" moving forward. Make sure you call the right file appropriately whether you want to communicate with the Demo or the Production server.
+
+Next: Selling for the first time on Postcart
+
