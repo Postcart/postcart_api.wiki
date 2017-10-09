@@ -21,7 +21,7 @@ Those will be needed to access the API.
 
 First and foremost, you will need to download some files that will help you connect to the API.
 
-You can download the Demo Mode API [here](https://demo.postcart.us/Postcart/public_api/postcart_api_v1_demo.zip) and the Production Mode API [here](https://post-cart.com/Postcart/public_api/postcart_api_v1.zip)
+You can download the **Demo Mode API** [here](https://demo.postcart.us/Postcart/public_api/postcart_api_v1_demo.zip) and the **Production Mode API** [here](https://post-cart.com/Postcart/public_api/postcart_api_v1.zip)
 
 The compressed files contain the the demo file called "apicaller_demo.php" and the production file called "apicaller.php". Those files handle all PHP communications with either the Demo or the Production server.
 
