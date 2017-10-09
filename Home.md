@@ -11,4 +11,4 @@ The Postcart API is written in PHP. Through the Postcart API, you will be able t
 **Installation**
 
 First and foremost, you will need to download some files that will help you connect to the API.
-You can download [here](https://post-cart.com/Postcart/public_api/postcart_api_v1)
+You can download [here](https://post-cart.com/Postcart/public_api/postcart_api_v1.zip)
